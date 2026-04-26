@@ -1,0 +1,180 @@
+{
+	"meta": {
+		"project": "pr-9-alg",
+		"version": "1.0.0",
+		"generatedAt": "2026-04-26",
+		"locale": "uk-UA"
+	},
+	"organization": {
+		"id": "org-001",
+		"name": "Algolab",
+		"departments": [
+			{
+				"id": "dep-frontend",
+				"title": "Frontend",
+				"lead": {
+					"employeeId": "emp-1001",
+					"name": "Olena Koval"
+				},
+				"skills": ["html", "css", "javascript", "react"]
+			},
+			{
+				"id": "dep-backend",
+				"title": "Backend",
+				"lead": {
+					"employeeId": "emp-1002",
+					"name": "Ihor Melnyk"
+				},
+				"skills": ["nodejs", "sql", "api-design", "testing"]
+			}
+		]
+	},
+	"employees": [
+		{
+			"id": "emp-1001",
+			"name": {
+				"first": "Olena",
+				"last": "Koval"
+			},
+			"contacts": {
+				"email": "olena.koval@example.com",
+				"phone": "+380501112233"
+			},
+			"roles": ["team-lead", "frontend-engineer"],
+			"active": true,
+			"workload": {
+				"weeklyHours": 40,
+				"availability": {
+					"monday": "09:00-18:00",
+					"tuesday": "09:00-18:00",
+					"wednesday": "09:00-18:00",
+					"thursday": "09:00-18:00",
+					"friday": "09:00-17:00"
+				}
+			}
+		},
+		{
+			"id": "emp-1002",
+			"name": {
+				"first": "Ihor",
+				"last": "Melnyk"
+			},
+			"contacts": {
+				"email": "ihor.melnyk@example.com",
+				"phone": "+380671234567"
+			},
+			"roles": ["team-lead", "backend-engineer"],
+			"active": true,
+			"workload": {
+				"weeklyHours": 40,
+				"availability": {
+					"monday": "10:00-19:00",
+					"tuesday": "10:00-19:00",
+					"wednesday": "10:00-19:00",
+					"thursday": "10:00-19:00",
+					"friday": "10:00-18:00"
+				}
+			}
+		}
+	],
+	"projects": [
+		{
+			"id": "prj-001",
+			"name": "Inventory Dashboard",
+			"status": "in-progress",
+			"budget": {
+				"currency": "UAH",
+				"planned": 320000,
+				"spent": 145500
+			},
+			"timeline": {
+				"startDate": "2026-03-01",
+				"endDate": "2026-07-30",
+				"milestones": [
+					{
+						"id": "ms-1",
+						"title": "Requirements",
+						"done": true
+					},
+					{
+						"id": "ms-2",
+						"title": "Prototype",
+						"done": true
+					},
+					{
+						"id": "ms-3",
+						"title": "Production Release",
+						"done": false
+					}
+				]
+			},
+			"team": [
+				{
+					"employeeId": "emp-1001",
+					"allocationPercent": 50
+				},
+				{
+					"employeeId": "emp-1002",
+					"allocationPercent": 50
+				}
+			],
+			"tasks": [
+				{
+					"id": "task-001",
+					"title": "Create API contract",
+					"priority": "high",
+					"tags": ["backend", "api", "spec"],
+					"estimateHours": 16,
+					"assignee": "emp-1002",
+					"checklist": [
+						{
+							"text": "Define endpoints",
+							"completed": true
+						},
+						{
+							"text": "Define error model",
+							"completed": false
+						}
+					]
+				},
+				{
+					"id": "task-002",
+					"title": "Build dashboard widgets",
+					"priority": "medium",
+					"tags": ["frontend", "ui", "charts"],
+					"estimateHours": 24,
+					"assignee": "emp-1001",
+					"checklist": [
+						{
+							"text": "Activity chart",
+							"completed": true
+						},
+						{
+							"text": "KPI cards",
+							"completed": false
+						}
+					]
+				}
+			]
+		}
+	],
+	"settings": {
+		"notifications": {
+			"email": true,
+			"slack": false,
+			"dailyDigestHour": 18
+		},
+		"security": {
+			"mfaRequired": true,
+			"passwordPolicy": {
+				"minLength": 12,
+				"requireNumbers": true,
+				"requireSymbols": true
+			}
+		},
+		"features": {
+			"experimental": ["smart-allocation", "auto-priority"],
+			"enabled": ["task-tracking", "reporting", "audit-log"]
+		}
+	}
+}
